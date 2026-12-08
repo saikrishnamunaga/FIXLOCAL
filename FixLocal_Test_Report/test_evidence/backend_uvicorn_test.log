@@ -1,0 +1,563 @@
+INFO:     Started server process [10236]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49674 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:60537 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:60538 - "POST /api/auth/refresh HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:49674 - "POST /api/auth/logout HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:59268 - "GET /api/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53472 - "GET /api/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59267 - "GET /api/repairers?search=&category=&city=&verifiedOnly=false&availableOnly=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64414 - "GET /api/repairers?search=&category=&city=&verifiedOnly=false&availableOnly=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57527 - "GET /api/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52175 - "GET /api/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50260 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52430 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51819 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61358 - "GET /api/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51362 - "GET /api/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50658 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51492 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64229 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58610 - "PATCH /api/requests/2/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64697 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59048 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53369 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53623 - "GET /api/auth/favourites HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61222 - "GET /api/auth/favourites HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53957 - "GET /api/repairers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65260 - "GET /api/repairers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56117 - "GET /api/auth/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51184 - "GET /api/auth/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52433 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57307 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51204 - "GET /api/requests/reviews HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53430 - "GET /api/requests/reviews HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:53436 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53436 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:53436 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:53436 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:53436 - "POST /api/auth/logout HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/auth/refresh HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53436 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53436 - "GET /api/requests HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53436 - "GET /api/admin/stats HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:53436 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "PATCH /api/admin/repairers/34/verify?is_verified=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "PATCH /api/admin/repairers/34/verify?is_verified=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?category=electrician HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?lat=17.4875&lng=78.4158&radius=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?city=NonExistentCityXYZ999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?city=Madhapur HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?category=mobile-repair&lat=17.4005&lng=78.3794 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?lat=28.6139&lng=77.209&radius=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?city=Warangal HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop&verified_only=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/repairers?category=plumber&search=Ganesh+Electrical+Works HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /uploads/test_f66248.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/requests HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:53436 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/requests/3/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/requests/3/quotes/2/approve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "PATCH /api/requests/3/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "PATCH /api/requests/3/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "PATCH /api/requests/3/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:53436 - "PATCH /api/requests/4/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:53436 - "POST /api/requests/3/reviews HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "POST /api/requests/4/reviews HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:53436 - "GET /api/admin/users?role=customer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/admin/repairers HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\uvicorn\protocols\http\httptools_impl.py", line 416, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\applications.py", line 1160, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\cors.py", line 87, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 130, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 116, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 670, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 326, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\local project\backend\app\routers\admin.py", line 99, in get_admin_repairers
+    "created_at": p.created_at,
+                  ^^^^^^^^^^^^
+AttributeError: 'RepairerProfile' object has no attribute 'created_at'
+INFO:     127.0.0.1:56876 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56876 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56876 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56876 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56876 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56876 - "POST /api/auth/logout HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/auth/refresh HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56876 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56876 - "GET /api/requests HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56876 - "GET /api/admin/stats HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56876 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "PATCH /api/admin/repairers/34/verify?is_verified=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "PATCH /api/admin/repairers/34/verify?is_verified=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?category=electrician HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?lat=17.4875&lng=78.4158&radius=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?city=NonExistentCityXYZ999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?city=Madhapur HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?category=mobile-repair&lat=17.4005&lng=78.3794 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?lat=28.6139&lng=77.209&radius=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?city=Warangal HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop&verified_only=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/repairers?category=plumber&search=Ganesh+Electrical+Works HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /uploads/test_c8a313.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/requests HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:56876 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "POST /api/requests/5/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56876 - "POST /api/requests/5/quotes/None/approve HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:56876 - "PATCH /api/requests/5/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56876 - "PATCH /api/requests/5/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56876 - "PATCH /api/requests/5/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56876 - "PATCH /api/requests/6/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56876 - "POST /api/requests/5/reviews HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56876 - "POST /api/requests/6/reviews HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56876 - "GET /api/admin/users?role=customer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56876 - "GET /api/admin/repairers HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\uvicorn\protocols\http\httptools_impl.py", line 416, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\applications.py", line 1160, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\cors.py", line 87, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 130, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 116, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 670, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 326, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\local project\backend\app\routers\admin.py", line 99, in get_admin_repairers
+    "created_at": p.created_at,
+                  ^^^^^^^^^^^^
+AttributeError: 'RepairerProfile' object has no attribute 'created_at'
+INFO:     127.0.0.1:56877 - "PATCH /api/admin/repairers/34/verify?is_verified=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/admin/users HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:56877 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56877 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/admin/users HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/requests/6/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/requests/5/quotes/None/approve HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:56877 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56877 - "GET /api/repairers?search=%27%3B+DROP+TABLE+users%3B+-- HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56877 - "POST /api/requests/7/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/requests/8/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/requests/9/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/requests/10/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/requests/11/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/requests/12/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/requests/13/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/requests/14/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/requests/15/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56877 - "POST /api/requests/16/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56881 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop+43bfb3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56881 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56881 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56881 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56881 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56881 - "POST /api/auth/logout HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/auth/refresh HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56881 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56881 - "GET /api/requests HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56881 - "GET /api/admin/stats HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56881 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "PATCH /api/admin/repairers/34/verify?is_verified=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "PATCH /api/admin/repairers/34/verify?is_verified=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop+43bfb3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?category=electrician HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?lat=17.4875&lng=78.4158&radius=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?city=NonExistentCityXYZ999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?city=Madhapur HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?category=mobile-repair&lat=17.4005&lng=78.3794 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?lat=28.6139&lng=77.209&radius=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?city=Warangal HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop+43bfb3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?search=QA+Hyd+Repair+Workshop+43bfb3&verified_only=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/repairers?category=plumber&search=Ganesh+Electrical+Works HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /uploads/test_43bfb3.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/requests HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:56881 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/requests/3/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/requests/3/quotes/2/approve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "PATCH /api/requests/3/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "PATCH /api/requests/3/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "PATCH /api/requests/3/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56881 - "PATCH /api/requests/4/status HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56881 - "POST /api/requests/3/reviews HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/requests/4/reviews HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56881 - "GET /api/admin/users?role=customer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/admin/repairers HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\uvicorn\protocols\http\httptools_impl.py", line 416, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\applications.py", line 1160, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\cors.py", line 87, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 130, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 116, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 670, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\fastapi\routing.py", line 326, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\mmuna\AppData\Roaming\Python\Python313\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\local project\backend\app\routers\admin.py", line 99, in get_admin_repairers
+    "created_at": p.created_at,
+                  ^^^^^^^^^^^^
+AttributeError: 'RepairerProfile' object has no attribute 'created_at'
+INFO:     127.0.0.1:56882 - "PATCH /api/admin/repairers/34/verify?is_verified=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/admin/users HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56882 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 429 Too Many Requests
+INFO:     127.0.0.1:56882 - "GET /api/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56882 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/admin/users HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56882 - "POST /api/requests/4/quotes HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56882 - "POST /api/requests/3/quotes/2/approve HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56882 - "POST /api/auth/register HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56882 - "GET /api/repairers?search=%27%3B+DROP+TABLE+users%3B+-- HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "GET /api/repairers?category=electrician&city=Kukatpally HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/ai/analyze-repair HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests/5/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests/6/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests/7/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests/8/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests/9/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests/10/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests/11/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests/12/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests/13/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56882 - "POST /api/requests/14/quotes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54354 - "GET /api/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54356 - "GET /api/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54355 - "GET /api/repairers?search=&category=&city=&verifiedOnly=false&availableOnly=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54357 - "GET /api/repairers?search=&category=&city=&verifiedOnly=false&availableOnly=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53944 - "GET /api/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58406 - "GET /api/repairers?search=&category=electrician&city=&verifiedOnly=false&availableOnly=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50904 - "GET /api/categories HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56696 - "GET /api/repairers?search=&category=electrician&city=Kukatpally&verifiedOnly=false&availableOnly=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61900 - "GET /api/repairers/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63182 - "GET /api/repairers/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55543 - "GET /api/requests/reviews?repairer_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62376 - "GET /api/requests/reviews?repairer_id=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60193 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60194 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60195 - "GET /api/requests HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61728 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61729 - "GET /api/auth/me HTTP/1.1" 200 OK

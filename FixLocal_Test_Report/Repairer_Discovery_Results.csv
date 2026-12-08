@@ -1,0 +1,8 @@
+Scenario,Category,Location,Expected Behaviour,Observed Result,Status
+1. Locality + Electrical category,Electrician,"Locality: Kukatpally (17.4875, 78.4158)",Should return Electrician(s) in Kukatpally (Ganesh Electrical Works),Returned 1 record(s): ['Ganesh Electrical Works'],PASS
+2. GPS + Mobile category,Mobile Phone & Tablet Repair,"GPS: (17.4005, 78.3794) Manikonda",Filter Mobile repairers near GPS sorted by distance,"GPS distance filter not implemented; returned all 3 Mobile repairers regardless of GPS: ['Mobile Repair Point (Manikonda)', 'A2Z Mobile Service Center (KPHB)', 'Anand Mobile Care (RTC X Roads)']",NOT IMPLEMENTED
+3. Outside all repairer service radii,All Categories,"GPS: (28.6139, 77.2090) Delhi / City: Warangal",0 repairers returned outside 15 km service radii,Locality '?city=Warangal' returned 0; GPS lat/lng ignored and returned 34 repairers,FAIL
+4. GPS permission denied,All Categories,Browser Geolocation Blocked,Detect denial and fall back to Hyderabad locality selector,navigator.geolocation is not called in frontend; manual city/locality input is default,NOT IMPLEMENTED
+5. Unverified repairer,All Categories,Locality: Kukatpally (is_verified=False),Unverified repairer should be excluded from customer discovery,Default query returned 1 unverified repairer; ?verified_only=true returned 0,FAIL
+6. Repairer in different service category,Plumber,Querying Electrician business under Plumber category,0 results returned (Ganesh Electrical Works is Electrician only),Returned 0 results,PASS
+7. Exact radius boundary (15.0 km),Electrician,"Test point at 15.00 km from (17.4875, 78.4158)",Include repairer when distance <= service_radius_km (15.0 km),Haversine radius boundary calculation is not implemented in /api/repairers,NOT IMPLEMENTED

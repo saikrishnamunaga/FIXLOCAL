@@ -1,0 +1,51 @@
+Test ID,Category,Test Input,Expected Result,Actual Result,Status
+AUTH-01,Authentication,Register new customer (qa.cust.43bfb3@example.com),HTTP 200 with access_token and role='customer',"HTTP 200, role=customer, id=37",PASS
+AUTH-02,Authentication,Register new repairer (qa.rep.43bfb3@example.com),"HTTP 200, role='repairer', RepairerProfile created with is_verified=False","HTTP 200, role='repairer', profile_id=34, is_verified=False",PASS
+AUTH-03,Authentication,Register duplicate email (qa.cust.43bfb3@example.com),HTTP 400 rejecting duplicate account,HTTP 400: An account with this email address already exists. Please log in instead.,PASS
+AUTH-04,Authentication,Login valid customer (qa.cust.43bfb3@example.com),HTTP 200 returning access_token and refresh_token,"HTTP 200, token_type=bearer",PASS
+AUTH-05,Authentication,Login with incorrect password,HTTP 401 Unauthorized,HTTP 401: Invalid email or password. Please verify your credentials and try again.,PASS
+AUTH-06,Authentication,Submit empty registration fields,HTTP 400 or 422 validation error,HTTP 400: Invalid email address format.,PASS
+AUTH-07,Authentication,Weak password ('abc' and 'PasswordOnly'),HTTP 400 rejecting short or digit-less password,Short: HTTP 400 (Password must be at least 8 characters long.); No-digit: HTTP 400 (Password must contain at least one digit (0-9).),PASS
+AUTH-08,Authentication,Logout & attempt refresh token reuse,Logout HTTP 200; reusing revoked refresh token returns HTTP 401,Logout HTTP 200; Refresh reuse HTTP 401 (Invalid or revoked refresh token.),PASS
+AUTH-09,Authentication,Access /api/auth/me & /api/requests without JWT,HTTP 401 Unauthorized on both,/me: HTTP 401; /requests: HTTP 401,PASS
+AUTH-10,Authentication,Customer accesses GET /api/admin/stats,HTTP 403 Forbidden (role restriction),HTTP 403: Access denied. This section requires one of these roles: admin.,PASS
+REP-01,Repairer Management,Create repairer profile via repairer signup,RepairerProfile record created in DB for new repairer,Profile ID 34 created automatically on registration,PASS
+REP-02,Repairer Management,Update repairer business info (backend persistence),PUT/PATCH endpoint updates RepairerProfile in DB,Frontend RepairerProfileEditPage mutates React state only; no PUT/PATCH /api/repairers endpoint in backend,NOT IMPLEMENTED
+REP-03,Repairer Management,Add/update repairer service categories (backend persistence),Endpoint persists category associations in repairer_categories,Frontend RepairerServicesPage mutates React state only; no backend endpoint implemented,NOT IMPLEMENTED
+REP-04,Repairer Management,Set repair prices (backend persistence),Endpoint persists starting_price/visiting_charge in DB,Frontend RepairerPricingPage mutates React state only; no backend endpoint implemented,NOT IMPLEMENTED
+REP-05,Repairer Management,Set service radius (backend persistence),Endpoint persists service_radius_km in DB,Frontend RepairerPricingPage slider mutates React state only; no backend endpoint implemented,NOT IMPLEMENTED
+REP-06,Repairer Management,Admin toggles is_verified on repairer #34,"HTTP 200, is_verified toggles True -> False",Verify HTTP 200 (is_verified=True); Revoke HTTP 200 (is_verified=False),PASS
+REP-07,Repairer Management,Query GET /api/repairers while QA repairer is unverified,Unverified repairers should be hidden unless verified_only=false,Observed 1 unverified record returned in default GET /api/repairers (verified_only defaults to False),FAIL
+SRCH-01,Repairer Search,GET /api/repairers?category=electrician,Returns repairers belonging to Electrician category,"HTTP 200, count=6",PASS
+SRCH-02,Repairer Search,GET /api/repairers?city=Kukatpally,Returns repairers located in Kukatpally,"HTTP 200, count=4",PASS
+SRCH-03,Repairer Search,Search using GPS coordinates (lat/lng),API accepts lat/lng and filters/computes distance,No lat/lng params in /api/repairers; returned all 34 repairers unfiltered,NOT IMPLEMENTED
+SRCH-04,Repairer Search,Exclude repairers outside selected radius,Only repairers within radius_km returned,No Haversine/radius filtering implemented in backend or frontend,NOT IMPLEMENTED
+SRCH-05,Repairer Search,Nearest repairers appear first,Results ordered ascending by distance,Backend returns DB order; frontend supports rating/experience/price sorting only,NOT IMPLEMENTED
+SRCH-06,Repairer Search,GET /api/repairers?city=NonExistentCityXYZ999,HTTP 200 returning empty list [],"HTTP 200, count=0",PASS
+SRCH-07,Repairer Search,GPS permission denied handling,Graceful prompt/fallback when navigator.geolocation denied,Browser Geolocation API is not integrated in FindRepairersPage.tsx,NOT IMPLEMENTED
+SRCH-08,Repairer Search,Fallback to locality-based search,Locality filter functions independently,Locality filter ?city=Madhapur returned 2 repairers,PASS
+IMG-01,Image Upload,Upload valid JPG (644 bytes) to /api/ai/analyze-repair,HTTP 200 with AI analysis; file saved to uploads/,"HTTP 200, saved=True",PASS
+IMG-02,Image Upload,Upload valid PNG (116 bytes) to /api/ai/analyze-repair,HTTP 200 with AI analysis; file saved to uploads/,"HTTP 200, saved=True",PASS
+IMG-03,Image Upload,Upload 11 MB oversized image to /api/ai/analyze-repair,HTTP 400/413 rejecting file > 10 MB,HTTP 200 (backend accepted and wrote 11 MB without server-side size check),FAIL
+IMG-04,Image Upload,Upload PDF file to /api/ai/analyze-repair,HTTP 400 rejecting non-image MIME/extension,HTTP 200 (backend saved .pdf without MIME/extension validation),FAIL
+IMG-05,Image Upload,Upload 0-byte empty file to /api/ai/analyze-repair,HTTP 400 rejecting empty file,HTTP 200 (backend saved 0-byte file without check),FAIL
+IMG-06,Image Upload,Check server-side file validation & error messages,Backend returns descriptive 400 errors for invalid uploads,Frontend checks size <10MB & accept='image/*'; backend /api/ai/analyze-repair lacks size/MIME/empty-file checks,FAIL
+IMG-07,Image Upload,GET /uploads/test_43bfb3.png,HTTP 200 returning stored image bytes,"HTTP 200, content-type=image/png, len=116",PASS
+REQ-01,Request & Booking,Customer creates repair request assigned to QA repairer,HTTP 200 with reference_no and repairer details,"HTTP 200, id=3, ref=FL-HYD-7914",PASS
+REQ-02,Request & Booking,Create repair request with missing item_name & damage_description,HTTP 422 Unprocessable Entity validation error,HTTP 422,PASS
+REQ-03,Request & Booking,Submit repair request with image_url,HTTP 200 with image stored in request.images,"HTTP 200, images_count=1",PASS
+REQ-04,Request & Booking,Verify initial status of newly created request,Initial status is 'pending',status='pending',PASS
+REQ-05,Request & Booking,Repairer submits quotation ₹450 on request #3,HTTP 200 creating RepairQuote and setting request status='quote_provided',"HTTP 200, quote_id=2, repairer_name=QA Hyd Repair Workshop 43bfb3",PASS
+REQ-06,Request & Booking,Customer approves quote #2 on request #3,HTTP 200 setting request status='customer_approved' and quote status='accepted',"HTTP 200, request_status='customer_approved'",PASS
+REQ-07,Request & Booking,Reject individual quotation as customer,Dedicated reject-quote endpoint/UI marks quote declined,Only request-level status 'rejected'/'cancelled' or auto-declining competing quotes upon approval exists; no standalone quote reject button/endpoint,NOT IMPLEMENTED
+REQ-08,Request & Booking,Transition status: customer_approved -> in_progress -> completed,Both transitions succeed with HTTP 200,in_progress: HTTP 200 (in_progress); completed: HTTP 200 (completed),PASS
+REQ-09,Request & Booking,Attempt invalid transitions (completed->pending & pending->completed),HTTP 400 rejecting invalid transitions,completed->pending: HTTP 400; pending->completed: HTTP 400,PASS
+REQ-10,Request & Booking,Verify request #3 status is 'completed' with full history,status='completed' and status_history has 5 lifecycle events,"status=completed, history_len=5",PASS
+REQ-11,Request & Booking,Submit 5-star review on completed request #3,HTTP 200 saving Review & updating repairer rating,"HTTP 200, rating=5",PASS
+REQ-12,Request & Booking,Attempt review on pending request #4,HTTP 400 rejecting review before completion,HTTP 400: You can leave a review once the repair job is marked completed.,PASS
+ADM-01,Admin,Login as administrator (admin@fixlocal.in),HTTP 200 with role='admin',"HTTP 200, role=admin",PASS
+ADM-02,Admin,Admin views registered customers,HTTP 200 returning list of customer accounts,"HTTP 200, customers_count=2",PASS
+ADM-03,Admin,Admin views registered repairers,HTTP 200 returning repairer directory,HTTP 500 (Internal Server Error),FAIL
+ADM-04,Admin,Admin verifies repairer #34,"HTTP 200, is_verified=True","HTTP 200, is_verified=True",PASS
+ADM-05,Admin,Admin views all repair requests via GET /api/requests,HTTP 200 returning all platform requests,"HTTP 200, total_requests=4",PASS
+ADM-06,Admin,Repairer account attempts GET /api/admin/users,HTTP 403 Forbidden,HTTP 403: Access denied. This section requires one of these roles: admin.,PASS

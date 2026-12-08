@@ -1,0 +1,65 @@
+[
+  {
+    "Security Check": "Password Hashing",
+    "Test Scenario": "Inspect stored user password hash in SQLite",
+    "Expected Behaviour": "Bcrypt hash starting with $2b$ (not plaintext)",
+    "Observed Result": "Stored prefix: $2b$12$... (len=60)",
+    "Status": "PASS"
+  },
+  {
+    "Security Check": "Invalid Login & Rate Limiting",
+    "Test Scenario": "6 consecutive invalid login attempts for test user",
+    "Expected Behaviour": "Attempts 1-5 return 401; 6th returns 429 Too Many Requests",
+    "Observed Result": "HTTP statuses observed: [401, 401, 401, 401, 401, 429]",
+    "Status": "PASS"
+  },
+  {
+    "Security Check": "Token Validation",
+    "Test Scenario": "Send tampered JWT to GET /api/auth/me",
+    "Expected Behaviour": "HTTP 401 Unauthorized",
+    "Observed Result": "HTTP 401",
+    "Status": "PASS"
+  },
+  {
+    "Security Check": "Role-Based & Admin Restrictions",
+    "Test Scenario": "Signup with role='admin' & customer accessing /api/admin/users",
+    "Expected Behaviour": "Signup coerced to 'customer'; /api/admin/users returns 403",
+    "Observed Result": "Signup assigned role='customer'; /api/admin/users HTTP 403",
+    "Status": "PASS"
+  },
+  {
+    "Security Check": "Unauthorized Repairer/Quote Actions",
+    "Test Scenario": "Customer submits quote; repairer approves quote",
+    "Expected Behaviour": "Both rejected with HTTP 403",
+    "Observed Result": "Customer quote HTTP 403; Repairer approve HTTP 403",
+    "Status": "PASS"
+  },
+  {
+    "Security Check": "Input Validation",
+    "Test Scenario": "Malformed email 'not-an-email' on register",
+    "Expected Behaviour": "HTTP 400 Bad Request",
+    "Observed Result": "HTTP 400: Invalid email address format.",
+    "Status": "PASS"
+  },
+  {
+    "Security Check": "SQL Injection Protection",
+    "Test Scenario": "SQLi payloads in login email and repairer search",
+    "Expected Behaviour": "Parameterized queries reject login (401) & safely return empty/normal 200 on search",
+    "Observed Result": "Login HTTP 401; Search HTTP 200 (count=0)",
+    "Status": "PASS"
+  },
+  {
+    "Security Check": "File Upload Restrictions",
+    "Test Scenario": "Upload .pdf and 11 MB binary to /api/ai/analyze-repair",
+    "Expected Behaviour": "Reject non-image extensions/MIME types and oversized files",
+    "Observed Result": ".pdf returned HTTP 200; 11 MB returned HTTP 200 (missing server-side MIME/size validation & filename sanitization)",
+    "Status": "FAIL"
+  },
+  {
+    "Security Check": "Sensitive Information Exposure",
+    "Test Scenario": "Check /api/auth/me & /api/admin/users payloads for password hashes",
+    "Expected Behaviour": "No hashed_password or secret fields exposed",
+    "Observed Result": "User keys checked; hashed_password present=False",
+    "Status": "PASS"
+  }
+]

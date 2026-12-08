@@ -1,0 +1,51 @@
+Operation,Iteration,Response Time (ms),HTTP Status,Success,Notes
+Login,1,218.05,200,True,POST /api/auth/login
+Login,2,218.15,200,True,POST /api/auth/login
+Login,3,219.39,200,True,POST /api/auth/login
+Login,4,221.01,200,True,POST /api/auth/login
+Login,5,225.11,200,True,POST /api/auth/login
+Login,6,216.66,200,True,POST /api/auth/login
+Login,7,214.4,200,True,POST /api/auth/login
+Login,8,226.89,200,True,POST /api/auth/login
+Login,9,218.38,200,True,POST /api/auth/login
+Login,10,222.92,200,True,POST /api/auth/login
+Repairer Search,1,3.18,200,True,GET /api/repairers?category=electrician&city=Kukatpally (1 hits)
+Repairer Search,2,3.27,200,True,GET /api/repairers?category=electrician&city=Kukatpally (1 hits)
+Repairer Search,3,2.96,200,True,GET /api/repairers?category=electrician&city=Kukatpally (1 hits)
+Repairer Search,4,2.76,200,True,GET /api/repairers?category=electrician&city=Kukatpally (1 hits)
+Repairer Search,5,3.31,200,True,GET /api/repairers?category=electrician&city=Kukatpally (1 hits)
+Repairer Search,6,2.48,200,True,GET /api/repairers?category=electrician&city=Kukatpally (1 hits)
+Repairer Search,7,2.24,200,True,GET /api/repairers?category=electrician&city=Kukatpally (1 hits)
+Repairer Search,8,1.92,200,True,GET /api/repairers?category=electrician&city=Kukatpally (1 hits)
+Repairer Search,9,2.81,200,True,GET /api/repairers?category=electrician&city=Kukatpally (1 hits)
+Repairer Search,10,2.14,200,True,GET /api/repairers?category=electrician&city=Kukatpally (1 hits)
+Image Upload,1,1.62,200,True,POST /api/ai/analyze-repair (PNG 32x32)
+Image Upload,2,1.58,200,True,POST /api/ai/analyze-repair (PNG 32x32)
+Image Upload,3,2.24,200,True,POST /api/ai/analyze-repair (PNG 32x32)
+Image Upload,4,1.65,200,True,POST /api/ai/analyze-repair (PNG 32x32)
+Image Upload,5,1.52,200,True,POST /api/ai/analyze-repair (PNG 32x32)
+Image Upload,6,1.42,200,True,POST /api/ai/analyze-repair (PNG 32x32)
+Image Upload,7,1.44,200,True,POST /api/ai/analyze-repair (PNG 32x32)
+Image Upload,8,2.06,200,True,POST /api/ai/analyze-repair (PNG 32x32)
+Image Upload,9,1.61,200,True,POST /api/ai/analyze-repair (PNG 32x32)
+Image Upload,10,1.53,200,True,POST /api/ai/analyze-repair (PNG 32x32)
+Create Request,1,18.2,200,True,POST /api/requests (id=5)
+Create Request,2,18.43,200,True,POST /api/requests (id=6)
+Create Request,3,18.6,200,True,POST /api/requests (id=7)
+Create Request,4,16.12,200,True,POST /api/requests (id=8)
+Create Request,5,15.5,200,True,POST /api/requests (id=9)
+Create Request,6,15.96,200,True,POST /api/requests (id=10)
+Create Request,7,16.14,200,True,POST /api/requests (id=11)
+Create Request,8,14.73,200,True,POST /api/requests (id=12)
+Create Request,9,15.5,200,True,POST /api/requests (id=13)
+Create Request,10,16.77,200,True,POST /api/requests (id=14)
+Submit Quotation,1,9.68,200,True,POST /api/requests/5/quotes
+Submit Quotation,2,9.4,200,True,POST /api/requests/6/quotes
+Submit Quotation,3,11.13,200,True,POST /api/requests/7/quotes
+Submit Quotation,4,11.4,200,True,POST /api/requests/8/quotes
+Submit Quotation,5,10.05,200,True,POST /api/requests/9/quotes
+Submit Quotation,6,13.36,200,True,POST /api/requests/10/quotes
+Submit Quotation,7,9.88,200,True,POST /api/requests/11/quotes
+Submit Quotation,8,9.01,200,True,POST /api/requests/12/quotes
+Submit Quotation,9,9.01,200,True,POST /api/requests/13/quotes
+Submit Quotation,10,10.32,200,True,POST /api/requests/14/quotes
